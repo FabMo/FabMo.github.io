@@ -1884,6 +1884,18 @@
       "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.65/fabmo-engine_linux_raspberry-pi_v4.2.65.fmp",
       "changelog": "Jogs that are stopped by a limit switch or stop input now stay stopped, and manual moves start more smoothly.\n\nFixed:\n- A jog halted by a limit switch or stop input no longer starts moving again by itself.\n- Quickly closing and reopening the keypad no longer locks up manual mode until a restart.\n- The tool's own Wi-Fi access point is no longer set up more than once at startup.\n- The editor's syntax check now accepts the pound sign (#) in CN commands.\n\nImproved:\n- Manual moves from the keypad and pendant now ease into motion instead of starting abruptly.\n\nChanged:\n- The \"Jobs\" label now reads \"Job Queues\".",
       "date": "2026-11-25T17:31:31.809Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Engine",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.2.67",
+      "md5": "06b8c1f4b57559d942b31a94096c3894",
+      "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.67/fabmo-engine_linux_raspberry-pi_v4.2.67.fmp",
+      "changelog": "New:\n- Ghost runs no longer add \"(ghost)\" jobs to history or change your saved Move settings.\n- Ghost dialog suggests a Z lift from the file, shows the lowest cut, and warns near top of travel.\n- Previewer now draws 5-axis and B-axis indexer files, with a machine model following the tool.\n- Keypad speeds and jerk for A and B can be set under Manual > Advanced in Configuration.\n\nImproved:\n- The previewer's Machine toggle moved from the settings panel to the bottom bar, beside Path and Material.\n- New jobs appear in the queue sooner, and the dashboard no longer stalls while a preview loads.\n- The toolpath now starts appearing while a file is still loading in the previewer.\n- Console ghost dialog now matches the Job Manager's, and its ghost button no longer goes dead.\n\nFixed:\n- Very long files are no longer cut short in the preview, bounds check or ghost run.\n- Jogging a rotary axis alone in inch units no longer runs slow and keeps turning after release.\n- Previewed stock no longer hangs past work zero when X/Y are zeroed at the sheet corner.",
+      "date": "2026-11-30T15:55:35.586Z"
     }
   ]
 }
