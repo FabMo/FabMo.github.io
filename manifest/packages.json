@@ -1908,6 +1908,18 @@
       "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.69/fabmo-engine_linux_raspberry-pi_v4.2.69.fmp",
       "changelog": "This update fixes rotary axis positions shifting on inch machines after a restart. It also keeps a record of power dips to help track down unexpected restarts.\n\nFixed:\n- Rotary A, B or C positions no longer shift after the tool restarts or reconnects on inch machines.\n- Before, a non-zero rotary base position came back wrong, moving your rotary work zero.\n\nImproved:\n- Low-power dips and Raspberry Pi restarts are now recorded, and the record survives reboots and power cycles.\n- Diagnostic files you send to support now include this power history to help explain sudden restarts.",
       "date": "2026-12-01T22:24:13.761Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Engine",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.2.71",
+      "md5": "b3452dd72f4bb5affd16da2f03560667",
+      "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.71/fabmo-engine_linux_raspberry-pi_v4.2.71.fmp",
+      "changelog": "Fixed:\n- Machine settings are no longer overwritten with defaults after a controller reset or alarm.\n- Non-Desktop machines no longer home X first; homing order now comes from the machine profile.\n- Jog keys held during a pause no longer move the tool after it ends.\n- Startup no longer hangs when the controller was left in a hold.\n- Reconnects no longer shift machine zero, and say when position could not be restored.\n- Changing units or zeroing A/B no longer mis-scales rotary axis settings.\n- Scan Table works after an update; camera services now restart automatically.\n\nImproved:\n- PgUp/PgDn now move Z at the fast Z speed; the speed slider no longer affects them.\n\nNew:\n- Support for the Lenze i510 spindle drive, with spindle load display.\n- Keypad distance fields have small on-screen arrows to step through common sizes.\n- Current Tool card shows A and B rows when those axes are enabled.\n- Variables tab in the Configuration app lists temporary (&) variables, read-only.",
+      "date": "2026-12-05T21:08:13.704Z"
     }
   ]
 }
