@@ -1920,6 +1920,18 @@
       "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.71/fabmo-engine_linux_raspberry-pi_v4.2.71.fmp",
       "changelog": "Fixed:\n- Machine settings are no longer overwritten with defaults after a controller reset or alarm.\n- Non-Desktop machines no longer home X first; homing order now comes from the machine profile.\n- Jog keys held during a pause no longer move the tool after it ends.\n- Startup no longer hangs when the controller was left in a hold.\n- Reconnects no longer shift machine zero, and say when position could not be restored.\n- Changing units or zeroing A/B no longer mis-scales rotary axis settings.\n- Scan Table works after an update; camera services now restart automatically.\n\nImproved:\n- PgUp/PgDn now move Z at the fast Z speed; the speed slider no longer affects them.\n\nNew:\n- Support for the Lenze i510 spindle drive, with spindle load display.\n- Keypad distance fields have small on-screen arrows to step through common sizes.\n- Current Tool card shows A and B rows when those axes are enabled.\n- Variables tab in the Configuration app lists temporary (&) variables, read-only.",
       "date": "2026-12-05T21:08:13.704Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Engine",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.2.73",
+      "md5": "141be5b8bc3262858c37b74b8aabb392",
+      "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.73/fabmo-engine_linux_raspberry-pi_v4.2.73.fmp",
+      "changelog": "New:\n- Z has a top limit: after homing, jobs and the keypad will not move Z above home height.\n- Configuration app has an Accessories section for the indexer, tangential knife and 5-axis head.\n- The previewer draws indexer, knife and 5-axis files according to those Accessories settings.\n\nImproved:\n- C3 (home) and C2 (Z-zero) no longer move X or Y off a limit switch; the keypad opens instead.\n- C2 now checks X, Y and Z limit switches before zeroing, not just Z.\n- Tool change (C9) asks if the tool is already in and Z-zeroed, and skips unneeded steps.\n- C9 also reminds you to clip on the bit and place the plate before Z-zeroing.\n- The Job Queue Add button now shows .sbp files by default.\n\nFixed:\n- A pause or message while parked on a limit switch no longer ends the job with \"Limit Hit!\"\n- Ghost runs keep their Z lift when a file calls a tool change before its first move.",
+      "date": "2026-12-06T22:37:55.578Z"
     }
   ]
 }
