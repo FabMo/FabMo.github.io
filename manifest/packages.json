@@ -1932,6 +1932,18 @@
       "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.73/fabmo-engine_linux_raspberry-pi_v4.2.73.fmp",
       "changelog": "New:\n- Z has a top limit: after homing, jobs and the keypad will not move Z above home height.\n- Configuration app has an Accessories section for the indexer, tangential knife and 5-axis head.\n- The previewer draws indexer, knife and 5-axis files according to those Accessories settings.\n\nImproved:\n- C3 (home) and C2 (Z-zero) no longer move X or Y off a limit switch; the keypad opens instead.\n- C2 now checks X, Y and Z limit switches before zeroing, not just Z.\n- Tool change (C9) asks if the tool is already in and Z-zeroed, and skips unneeded steps.\n- C9 also reminds you to clip on the bit and place the plate before Z-zeroing.\n- The Job Queue Add button now shows .sbp files by default.\n\nFixed:\n- A pause or message while parked on a limit switch no longer ends the job with \"Limit Hit!\"\n- Ghost runs keep their Z lift when a file calls a tool change before its first move.",
       "date": "2026-12-06T22:37:55.578Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Updater",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.0.63",
+      "md5": "7c78d750aa4d8a692d4182bc45df45a8",
+      "url": "https://github.com/FabMo/FabMo-Updater/releases/download/v4.0.63/fabmo-updater_linux_raspberry-pi_v4.0.63.fmp",
+      "changelog": "Updates downloaded over slow or unreliable network connections are now checked before they can be installed.\n\nFixed:\n- Retrying a slow update download no longer corrupts the update file or marks a broken update as ready.\n- Each downloaded update is checked against its published fingerprint and rejected if it does not match.\n\nImproved:\n- Retrying an update while it is still downloading continues the same download instead of starting another.\n- An update that has already been downloaded and checked is not downloaded again.\n- A download that receives nothing for 90 seconds is dropped, so you can try again.\n- Only one update downloads at a time; starting a different one waits until the current download finishes.",
+      "date": "2026-12-10T21:54:14.434Z"
     }
   ]
 }
