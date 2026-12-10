@@ -1944,6 +1944,18 @@
       "url": "https://github.com/FabMo/FabMo-Updater/releases/download/v4.0.63/fabmo-updater_linux_raspberry-pi_v4.0.63.fmp",
       "changelog": "Updates downloaded over slow or unreliable network connections are now checked before they can be installed.\n\nFixed:\n- Retrying a slow update download no longer corrupts the update file or marks a broken update as ready.\n- Each downloaded update is checked against its published fingerprint and rejected if it does not match.\n\nImproved:\n- Retrying an update while it is still downloading continues the same download instead of starting another.\n- An update that has already been downloaded and checked is not downloaded again.\n- A download that receives nothing for 90 seconds is dropped, so you can try again.\n- Only one update downloads at a time; starting a different one waits until the current download finishes.",
       "date": "2026-12-10T21:54:14.434Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Engine",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.2.75",
+      "md5": "851cbfc9bbb7751c0da2b77dab7d5b87",
+      "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.75/fabmo-engine_linux_raspberry-pi_v4.2.75.fmp",
+      "changelog": "The FabMo Dashboard (Tool Status) app is removed; its features are now in the Console app.\nWith a Z prox switch, Z-Zero now probes the plate first and finishes with Z at the top.\n\nNew:\n- Shop Tools panels in Console can expand to full screen; Escape or the back arrow exits.\n\nImproved:\n- Updates show download progress and offer a browser download if the tool's own download fails.\n- Manual tool change raises Z after Z-Zeroing; MAX now reaches the top with a Z prox switch.\n- Probes and input checks in files read fresh input states before running.\n\nFixed:\n- Pause no longer floods the tool with retries when it does not take.\n- The Pause spinner no longer lingers; Resume and Quit display correctly at a program PAUSE.\n- Resume now continues the program when a limit input trips during a dialog.\n- With authorization off, the Auth input no longer acts as an OK button.\n- Console commands are no longer refused as \"not entered\" after a stray keypad command.",
+      "date": "2026-12-10T22:25:13.558Z"
     }
   ]
 }
