@@ -1956,6 +1956,18 @@
       "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.75/fabmo-engine_linux_raspberry-pi_v4.2.75.fmp",
       "changelog": "The FabMo Dashboard (Tool Status) app is removed; its features are now in the Console app.\nWith a Z prox switch, Z-Zero now probes the plate first and finishes with Z at the top.\n\nNew:\n- Shop Tools panels in Console can expand to full screen; Escape or the back arrow exits.\n\nImproved:\n- Updates show download progress and offer a browser download if the tool's own download fails.\n- Manual tool change raises Z after Z-Zeroing; MAX now reaches the top with a Z prox switch.\n- Probes and input checks in files read fresh input states before running.\n\nFixed:\n- Pause no longer floods the tool with retries when it does not take.\n- The Pause spinner no longer lingers; Resume and Quit display correctly at a program PAUSE.\n- Resume now continues the program when a limit input trips during a dialog.\n- With authorization off, the Auth input no longer acts as an OK button.\n- Console commands are no longer refused as \"not entered\" after a stray keypad command.",
       "date": "2026-12-10T22:25:13.558Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Updater",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.0.65",
+      "md5": "4b10fd7cbe366d862a7803fc1d667e98",
+      "url": "https://github.com/FabMo/FabMo-Updater/releases/download/v4.0.65/fabmo-updater_linux_raspberry-pi_v4.0.65.fmp",
+      "changelog": "This update fixes network discovery and stops two sources of files slowly filling the tool's storage.\n\nFixed:\n- The tool now properly announces itself on your local network; before, only its .local name worked.\n- The network log is now trimmed automatically; on long-running tools it could grow to hundreds of megabytes.\n- Network setup no longer saves a new set of backup files at startup; old leftovers are removed.",
+      "date": "2026-12-12T21:25:58.093Z"
     }
   ]
 }
