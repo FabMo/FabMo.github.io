@@ -1968,6 +1968,18 @@
       "url": "https://github.com/FabMo/FabMo-Updater/releases/download/v4.0.65/fabmo-updater_linux_raspberry-pi_v4.0.65.fmp",
       "changelog": "This update fixes network discovery and stops two sources of files slowly filling the tool's storage.\n\nFixed:\n- The tool now properly announces itself on your local network; before, only its .local name worked.\n- The network log is now trimmed automatically; on long-running tools it could grow to hundreds of megabytes.\n- Network setup no longer saves a new set of backup files at startup; old leftovers are removed.",
       "date": "2026-12-12T21:25:58.093Z"
+    },
+    {
+      "os": "linux",
+      "product": "FabMo-Engine",
+      "platform": "raspberry-pi",
+      "system": "dt",
+      "updaterNeeded": "v2.0.0",
+      "version": "v4.2.77",
+      "md5": "83fbdd605201d033b20b450cbd9534f2",
+      "url": "https://github.com/FabMo/FabMo-Engine/releases/download/v4.2.77/fabmo-engine_linux_raspberry-pi_v4.2.77.fmp",
+      "changelog": "The tool's wifi access point now turns on only when no Ethernet or wifi network is connected.\nTurn AP Mode on in network settings to keep it on.\n\nNew:\n- Send Logs to ShopBot Support button on the General tab sends a diagnostic bundle in one step.\n- Tool Finder sends the tool's name and local address to ShopBot. It is on by default, General tab.\n- PRS5 ATC: Semi-Auto tool change on the Tools card lets you change tools by hand, with Z from the tool table.\n\nImproved:\n- ATC calibration can retry a failed clip, or resume an interrupted run.\n- Tool measuring uses the movable Z-zero plate only when the Tools card is set to Manual.\n- PRS5 ATC: the tool bar sensor is now input 9 by default, previously input 12.\n\nFixed:\n- The keypad no longer stays locked out after a driver fault during a jog.\n- Resume now says why it was refused when a fault or stop input is still active.\n- Z is now correct after removing a tool by hand during an ATC tool change.",
+      "date": "2026-12-12T22:52:26.034Z"
     }
   ]
 }
